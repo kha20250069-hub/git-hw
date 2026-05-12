@@ -1,0 +1,1 @@
+This is the text used for the Intro to CS assignment
